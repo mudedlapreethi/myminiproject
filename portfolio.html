@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio website</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        header{
+            padding: 20px;
+            background: rgb(212, 254, 255);
+            height:50px;
+        }
+        header ul{
+            list-style: none;
+        }
+        header ul li{
+            display:inline;
+        }
+        header ul li a{
+            padding: 10px;
+            color: white;
+            background:rgb(99, 120, 158);
+            font-size: 19px;
+        }
+        .hero{
+            background: linear-gradient(to right,rgb(176, 78, 208),lightgrey);
+            color: white;
+            padding: 10px;
+            height: auto;
+            display: grid;
+            grid-template-columns: 40% 60%;
+        }
+        .hero div{
+            padding: 10px;
+            height: auto;
+            margin: 10px;
+        }
+        .image img{
+            height: 300px;
+            width: 300px;
+            border-radius: 50%;
+            box-shadow: 0px 0px 15px rgb(148, 123, 215);
+
+        }
+
+            .about{
+                padding: 10px;
+                height: auto;
+                display: grid;
+                grid-template-columns: 40% 60%;
+            }
+            .about div{
+                padding: 20px;
+                height: 400px;
+                margin: 10px;
+                box-shadow:0px 0px 20px rgb(14, 224, 231);
+
+            }
+            .about .company_image img{
+                height: 350px;
+                width: 100%;
+                border-radius: 20px;
+                box-shadow:0px 0px 20px rgb(95, 99, 210);
+            }
+            
+            .cards{
+                padding:20px;
+                display: flex;
+                gap:20px;
+                justify-content: center;
+                background:rgb(154, 210, 232);
+                text-align:center;
+
+                
+            }
+            .content p{
+                line-height:35px ;
+                
+            }
+              .cards div{
+                padding: 10px;
+                height: 300px;
+                width: 200px;
+                border-radius: 15px;
+                background:rgb(247, 248, 248);
+                box-shadow:0px 0px 20px rgb(207, 149, 195);
+                line-height: 25px;
+                transition: linear 1s;
+               
+            }
+            
+            .contact{
+                height: auto;
+            }
+            .contact form{
+                padding: 10px;
+                width: 80%;
+                margin-bottom: auto;
+                margin-top: 100px;
+                box-shadow: 0px 0px 20px rgb(222, 121, 136);
+                margin:auto;
+                background: rgb(181, 239, 214);
+               
+
+            }
+            .contact form input{
+                width: 98%;
+                padding: 10px;
+                margin-top: 10px;
+            }
+            .contact form textarea{
+                width: 98%;
+                height: 150px;
+               
+            }
+            footer{
+                background: black;
+                color: white;
+                font-size: 20px;
+                text-align: center;
+                padding: 20px;
+            }
+            @media(max-width:986px){
+                body{
+                    background:aqua;
+                }
+                
+            }
+            @media(max-width:780px){
+                body{
+                    background:pink;
+                }
+                
+            }
+            @media(max-width:586px){
+                body{
+                    background:grey;
+                }
+                
+            }
+        
+        
+    </style>
+</head>
+<body>
+    <div class="Container">
+        <header>
+            <ul>
+                <li><a href="on click">Home</a></li>
+                 <li><a href="on click">About</a></li>
+                  <li><a href="onclick">Contact</a></li>
+            </ul>
+        </header>
+        <section>
+            <div class="hero">
+            <div class="title">
+            <h2>Hello,I am preethi</h2>
+            <h6>I am a Web Developer</h6>
+
+            </div>
+            <div class="image">
+                <img src="ceo.png" alt="ceo image">
+                </div>
+                </div>
+
+                <div class="about">
+
+                <div class="company_image">    
+                <img src="company.jpg" alt="company image">
+   
+    </div>   
+
+    <div class="content">
+                <h2>About</h2>
+                <p><i>Lorem Ipsum is a standard placeholder text used in the printing and 
+                    typesetting industry. It has been the industry's standard dummy text 
+                    since the 1500s, when an unknown printer scrambled a galley of type to
+                    create a type specimen book. You can easily generate Lorem Ipsum text
+                    using various online generators, which allow you to create placeholder
+                    text in any number of characters, words, sentences, or paragraphs. 
+                    This text is commonly used to give an impression of how a documentwill
+                     look once the actual content is added. </i></p>
+                     </div>
+                     </div>
+
+                     <div class="projects">
+                            <h2 style="text-align:center" >MY SERVICES</h2>
+                        <div class="cards">
+                           
+                    
+                             
+                        <div class="card1"><h2>UI/UX DESIGN</h2> 
+
+                            <ul><i>1.Clear and simple layout<br><br>
+                                 2.Consistent typography and colors<br><br>
+                                 3.Visible and intuitive navigation<br><br>
+                                 4.Feedback on user actions<br><br>
+                            </i></ul>
+                        </div>
+                      
+                          
+
+                        <div class="card2"><h2>WEB APPLICATION</h2>
+
+                            <ul><i>1.Google Docs <br><br>
+                                2.Gmail <br><br>
+                                3.Online banking portals<br><br>
+                                4.Online shopping dashboards<br><br>
+
+                            </i></ul>
+                        
+                        </div>
+                            
+
+                        <div class="card3"><h2>MOBILE APP</h2>
+                            
+                            <ul><i>1.Social networking <br><br>
+                                2.Online banking and payments<br><br>
+                                3.Shopping and deals<br><br>
+                                4.Productivity (notes, calendars)<br><br>
+                               
+                                
+                            </i></ul>
+
+                        </div>
+                           
+                        </div>
+                     </div>
+
+                     <div class="contact">
+                        <h2 style="text-align: center;">CONTACT FORM</h2>
+                      <form action="">
+
+                        <input type="text"placeholder="Enter Your Name"id=Name><br>
+                        <input type="Email"placeholder="Enter Your Email"id=Email><br>
+                        <input type="number"placeholder="Enter Your MobileNO"id=MobileNo><br><br>
+                        <textarea></textarea><br>
+                        <input type="submit"value="contact us"><br>
+                        </form>
+
+                     </div>
+                     
+                     </section>
+                     <footer><p>&Example.Com All Rights Reserved</p></footer>
+                    </div>
+                    <script>
+                        var memu=document.querySelector("menu");
+                        var ulblock =document.querySelector("ul_block");
+                        var username=document.querySelector("name");
+                        var email=document.querySelector("email");
+                        var mobileNo=document.querySelector("mobile");
+                        var message=document.querySelector("message");
+                        menu.addEventListner("click",()=>{
+                            ulblock.class.list.toggle(active-block);
+                        });
+                        function sendQuery(){
+                    
+                        alert(username.value+email.value+mobileNo.value+
+                        "Query is "+message.value);
+                        }
+                    </script>
+            
+            
+</body>
+</html>
